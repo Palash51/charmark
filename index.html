@@ -13,8 +13,12 @@
     <header class="header">
         <nav class="nav">
             <div class="nav-brand">
-                <h1>Charmark</h1>
-                <span class="tagline">Premium Cooler Solutions</span>
+                <div class="logo-container">
+                    <img src="chaarmark.svg" alt="ChaarMark" class="logo">
+                </div>
+                <div class="brand-text">
+                    <span class="tagline">Premium Cooler Solutions</span>
+                </div>
             </div>
             <ul class="nav-menu">
                 <li><a href="#home">Home</a></li>
@@ -32,17 +36,88 @@
 
     <!-- Hero Section -->
     <section id="home" class="hero">
-        <div class="hero-content">
-            <h1 class="hero-title">Premium Coolers<br><span class="highlight">Assembled with Care</span></h1>
-            <p class="hero-description">Since 2023, Charmark has been delivering high-quality cooler solutions with precision assembly and exceptional performance. Discover our range of premium cooling systems.</p>
-            <div class="hero-buttons">
-                <a href="#products" class="btn btn-primary">View Products</a>
-                <a href="#enquiry" class="btn btn-secondary">Get Quote</a>
+        <div class="hero-background">
+            <div class="bg-cooler bg-jumbo">
+                <img src="coolers/jumbo.png" alt="JUMBO Cooler Background">
+            </div>
+            <div class="bg-cooler bg-sumo">
+                <img src="coolers/sumo.png" alt="SUMO Cooler Background">
             </div>
         </div>
+        
+        <div class="hero-content">
+            <div class="hero-badge">
+                <span>🆕 NEW MODELS ADDED!</span>
+            </div>
+            <h1 class="hero-title">
+                <span class="title-line">SUMMER</span>
+                <span class="title-line">COOLER</span>
+                <span class="title-line highlight">COLLECTION.</span>
+            </h1>
+            <p class="hero-description">This Summer, Upgrade With CHAARMARK Coolers. Experience premium cooling solutions with cutting-edge technology and superior performance.</p>
+            <div class="hero-features">
+                <div class="feature-item">
+                    <div class="feature-icon">💨</div>
+                    <span>HIGH AIRFLOW</span>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">⚡</div>
+                    <span>SAVE ENERGY</span>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">✅</div>
+                    <span>DURABLE</span>
+                </div>
+            </div>
+            <div class="hero-buttons">
+                <a href="#products" class="btn btn-primary">
+                    <span>View Products</span>
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+                <a href="#enquiry" class="btn btn-secondary">
+                    <span>Get Quote</span>
+                    <i class="fas fa-phone"></i>
+                </a>
+            </div>
+        </div>
+        
         <div class="hero-image">
-            <div class="cooler-showcase">
-                <i class="fas fa-snowflake"></i>
+            <div class="coolers-showcase">
+                <div class="showcase-header">
+                    <div class="logo-container hero-logo-container">
+                        <img src="chaarmark.svg" alt="ChaarMark Logo" class="hero-logo">
+                    </div>
+                    <div class="showcase-text">
+                        <h3>Featured Models</h3>
+                        <p>Premium Cooling Solutions</p>
+                    </div>
+                </div>
+                
+                <div class="cooler-display">
+                    <div class="cooler-item featured-jumbo">
+                        <div class="cooler-badge">PREMIUM</div>
+                        <img src="coolers/jumbo.png" alt="JUMBO Cooler" class="cooler-img">
+                        <div class="cooler-info">
+                            <h3>JUMBO</h3>
+                            <div class="cooler-specs">
+                                <span>170 Ltrs. Approx.</span>
+                                <span>Size 26"</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="cooler-item featured-sumo">
+                        <div class="cooler-badge">BESTSELLER</div>
+                        <img src="coolers/sumo.png" alt="SUMO Cooler" class="cooler-img">
+                        <div class="cooler-info">
+                            <h3>SUMO</h3>
+                            <div class="cooler-specs">
+                                <span>210 Ltrs. Approx.</span>
+                                <span>Size 32"</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
             </div>
         </div>
     </section>
@@ -85,25 +160,81 @@
             <div class="products-grid">
                 <div class="product-card">
                     <div class="product-image">
-                        <i class="fas fa-cube"></i>
+                        <img src="coolers/mini.png" alt="MINI Cooler" class="product-cooler-img">
                     </div>
-                    <h3>Arctic Pro 15L</h3>
-                    <p>Compact design perfect for personal use and small gatherings</p>
-                    <div class="product-specs">
-                        <span>15L Capacity</span>
-                        <span>Portable</span>
+                    <div class="product-info">
+                        <h3>MINI</h3>
+                        <p>Ultra-compact cooling solution perfect for small spaces and personal use</p>
+                        <div class="product-specs">
+                            <div class="spec-item">
+                                <div class="spec-icon">💧</div>
+                                <span>30 Ltrs. Approx.</span>
+                            </div>
+                            <div class="spec-item">
+                                <div class="spec-icon">📏</div>
+                                <span>Size 12"</span>
+                            </div>
+                            <div class="spec-item">
+                                <div class="spec-icon">⚙️</div>
+                                <span>Mini Motor</span>
+                            </div>
+                            <div class="spec-item">
+                                <div class="spec-icon">🔄</div>
+                                <span>Auto Swing Movement</span>
+                            </div>
+                            <div class="spec-item">
+                                <div class="spec-icon">🎯</div>
+                                <span>3 Side Honeycomb Pad</span>
+                            </div>
+                            <div class="spec-item">
+                                <div class="spec-icon">🎛️</div>
+                                <span>3 Speed Control</span>
+                            </div>
+                            <div class="spec-item">
+                                <div class="spec-icon">📏</div>
+                                <span>19×16×42</span>
+                            </div>
+                        </div>
                     </div>
                 </div>
 
                 <div class="product-card">
                     <div class="product-image">
-                        <i class="fas fa-cube"></i>
+                        <img src="coolers/gini.png" alt="GINI Cooler" class="product-cooler-img">
                     </div>
-                    <h3>Frost Master 25L</h3>
-                    <p>Mid-range cooler ideal for family outings and camping trips</p>
-                    <div class="product-specs">
-                        <span>25L Capacity</span>
-                        <span>Durable</span>
+                    <div class="product-info">
+                        <h3>GINI</h3>
+                        <p>Compact and efficient cooling solution ideal for medium-sized rooms and spaces</p>
+                        <div class="product-specs">
+                            <div class="spec-item">
+                                <div class="spec-icon">💧</div>
+                                <span>55 Ltrs. Approx.</span>
+                            </div>
+                            <div class="spec-item">
+                                <div class="spec-icon">📏</div>
+                                <span>Size 12"</span>
+                            </div>
+                            <div class="spec-item">
+                                <div class="spec-icon">⚙️</div>
+                                <span>Mini Motor</span>
+                            </div>
+                            <div class="spec-item">
+                                <div class="spec-icon">🔄</div>
+                                <span>Auto Swing Movement</span>
+                            </div>
+                            <div class="spec-item">
+                                <div class="spec-icon">🎯</div>
+                                <span>3 Side Honeycomb Pad</span>
+                            </div>
+                            <div class="spec-item">
+                                <div class="spec-icon">🎛️</div>
+                                <span>3 Speed Control</span>
+                            </div>
+                            <div class="spec-item">
+                                <div class="spec-icon">📐</div>
+                                <span>19×16×31</span>
+                            </div>
+                        </div>
                     </div>
                 </div>
 
@@ -243,21 +374,31 @@
                             <i class="fas fa-phone"></i>
                             <div>
                                 <h4>Phone</h4>
-                                <p>+91 XXX XXX XXXX</p>
+                                <p>+91 7772851233</p>
+                                <p>+91 9009311155</p>
+                                <p>+91 9826942966</p>
                             </div>
                         </div>
                         <div class="contact-item">
                             <i class="fas fa-envelope"></i>
                             <div>
                                 <h4>Email</h4>
-                                <p>info@charmark.com</p>
+                                <p>info@chaarmark.com</p>
                             </div>
                         </div>
                         <div class="contact-item">
                             <i class="fas fa-map-marker-alt"></i>
                             <div>
-                                <h4>Location</h4>
-                                <p>India</p>
+                                <h4>Address</h4>
+                                <p>Ward no 7 Maheshwer road, Dhamnod Dhar, Madhya Pradesh</p>
+                                <p>PIN Code: 454552</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-globe"></i>
+                            <div>
+                                <h4>Website</h4>
+                                <p>www.chaarmark.com</p>
                             </div>
                         </div>
                     </div>
@@ -316,7 +457,9 @@
         <div class="container">
             <div class="footer-content">
                 <div class="footer-brand">
-                    <h3>Charmark</h3>
+                    <div class="logo-container footer-logo-container">
+                        <img src="chaarmark.svg" alt="ChaarMark" class="footer-logo">
+                    </div>
                     <p>Premium Cooler Solutions</p>
                 </div>
                 <div class="footer-links">
@@ -330,8 +473,10 @@
                 </div>
                 <div class="footer-contact">
                     <h4>Contact Info</h4>
-                    <p>Email: info@charmark.com</p>
-                    <p>Phone: +91 XXX XXX XXXX</p>
+                    <p>Email: info@chaarmark.com</p>
+                    <p>Phone: +91 7772851233</p>
+                    <p>Phone: +91 9009311155</p>
+                    <p>Phone: +91 9826942966</p>
                 </div>
             </div>
             <div class="footer-bottom">

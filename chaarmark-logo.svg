@@ -1,0 +1,26 @@
+<svg width="400" height="200" viewBox="0 0 400 200" xmlns="http://www.w3.org/2000/svg">
+  <!-- Orange background -->
+  <rect width="400" height="200" fill="#F39C12" rx="10"/>
+  
+  <!-- Number 4 - Main design -->
+  <g transform="translate(80, 30)">
+    <!-- Main vertical line of 4 -->
+    <rect x="45" y="0" width="18" height="90" fill="#1B365D"/>
+    <!-- Diagonal part of 4 -->
+    <polygon points="0,0 20,0 63,50 63,70 43,70 0,20" fill="#1B365D"/>
+    <!-- Horizontal line of 4 -->
+    <rect x="0" y="50" width="63" height="20" fill="#1B365D"/>
+    
+    <!-- Colored bars -->
+    <rect x="75" y="5" width="35" height="8" fill="#1B365D" rx="4"/>
+    <rect x="75" y="18" width="35" height="8" fill="#E74C3C" rx="4"/>
+    <rect x="75" y="31" width="35" height="8" fill="#F39C12" rx="4"/>
+    <rect x="75" y="44" width="35" height="8" fill="#27AE60" rx="4"/>
+  </g>
+  
+  <!-- ChaarMark text -->
+  <text x="40" y="150" font-family="Arial, sans-serif" font-size="42" font-weight="600" fill="#1B365D">ChaarMark</text>
+  
+  <!-- TM symbol -->
+  <text x="360" y="35" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#1B365D">TM</text>
+</svg>
